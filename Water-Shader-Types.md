@@ -17,3 +17,5 @@ This shader uses a small amount of displacement to the water. Note that this dis
 Shader 3, the wave shader:
 ![](http://i.imgur.com/XV81lp2.png)
 This shader uses more "real" techniques than the other shaders. It uses volume absorption to make the water blue, not the surface texture. It also uses static displacement on the surface.
+
+All images can be found on [Imgur](http://imgur.com/a/Cy4Gk)
