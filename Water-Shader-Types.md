@@ -1,5 +1,14 @@
 The Mineways' Cycles script has the ability to set up water shaders.
 
+You can change which water shader you use by editing "WATER_SHADER_TYPE = (#)" (Line #68).
+It looks like this by default:
+    # WATER_SHADER_TYPE controls the water shader that will be used.
+    # Use 0 for a solid block shader.
+    # Use 1 for a semi-transparent flat shader.
+    # Use 2 for a small, sharp waves shader.
+    # Use 3 for a wavy shader.
+    WATER_SHADER_TYPE = 1
+
 Currently there are 4 inbuilt water shaders available.
 
 Shader 0, the solid shader:
